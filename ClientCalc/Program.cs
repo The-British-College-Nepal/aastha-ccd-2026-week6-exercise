@@ -27,6 +27,4 @@ Console.WriteLine($"Divide({value1}, {value2})   = {client.Divide(value1, value2
 Console.WriteLine($"Power({value1}, {value2})    = {client.Power(value1, value2)}");
 Console.WriteLine($"SquareRoot({value1})  = {client.SquareRoot(value1)}");
 
-
-
 ((IClientChannel)client).Close();
